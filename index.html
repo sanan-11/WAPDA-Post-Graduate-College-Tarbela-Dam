@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WAPDA Post Graduate College Tarbela Dam | Gated Academic Excellence</title>
+  
+  <!-- Meta Tags for SEO -->
+  <meta name="description" content="Official website of WAPDA Post Graduate College, Tarbela Dam. Providing premier intermediate (F.Sc, ICS, I.Com) and undergraduate BS programs in a secure, lush-green campus.">
+  <meta name="keywords" content="WAPDA college Tarbela, WAPDA Post Graduate College Tarbela Dam, Tarbela Dam college, F.Sc Tarbela, BS Computer Science Swabi Haripur, Khyber Pakhtunkhwa, college for boys and girls WAPDA">
+  <meta name="author" content="WAPDA Post Graduate College Tarbela Dam">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- --- TOP UTILITY INFO BAR & ANNOUNCEMENT TICKER --- -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-contact">
+        <span><i class="fa-solid fa-phone"></i> +92 (938) 281190</span>
+        <span><i class="fa-solid fa-envelope"></i> info@wpgctarbela.edu.pk</span>
+        <span><i class="fa-solid fa-location-dot"></i> Sector-4, Tarbela Dam, KP</span>
+      </div>
+      
+      <div class="ticker-container">
+        <span class="ticker-label">Announcements</span>
+        <div class="ticker-wrapper">
+          <div class="ticker-list">
+            <span class="ticker-item"><i class="fa-solid fa-bullhorn"></i> Admissions Open for Fall Session 2026-27! Apply online today.</span>
+            <span class="ticker-item"><i class="fa-solid fa-calendar-day"></i> Last date to submit Intermediate registration forms is August 15, 2026.</span>
+            <span class="ticker-item"><i class="fa-solid fa-graduation-cap"></i> Merit lists for BS Computer Science and Chemistry to be displayed on August 20, 2026.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- --- NAVIGATION & HEADER --- -->
+  <header class="main-header" id="mainHeader">
+    <div class="container header-container">
+      <!-- Crest, Title, Logo combination -->
+      <a href="#home" class="header-logo-group">
+        <img src="images/logo1.jpeg" alt="College Crest" class="logo-img">
+        <div class="nav-title-group">
+          <span class="nav-logo-title">WAPDA Post Graduate College</span>
+          <span class="nav-logo-subtitle">Tarbela Dam</span>
+        </div>
+      </a>
+      
+      <!-- Desktop Navigation links -->
+      <nav class="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#academics" class="nav-link">Academics</a>
+        <a href="#admissions" class="nav-link">Admissions</a>
+        <a href="#gallery" class="nav-link">Campus Life</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button class="btn btn-accent btn-card" onclick="openAdmissionModal()">Apply Now</button>
+      </nav>
+      
+      <!-- Right WAPDA Seal Logo (Desktop) -->
+      <div class="header-logo-group d-none-mobile" style="margin-left: 1.5rem;">
+        <img src="images/logo2.jpeg" alt="WAPDA Seal Logo" class="logo-img">
+      </div>
+      
+      <!-- Mobile menu trigger -->
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- MOBILE SIDEBAR MENU --- -->
+  <div class="menu-backdrop" id="menuBackdrop"></div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#home" class="mobile-nav-link active" onclick="toggleMobileMenu()">Home</a>
+    <a href="#about" class="mobile-nav-link" onclick="toggleMobileMenu()">About Us</a>
+    <a href="#academics" class="mobile-nav-link" onclick="toggleMobileMenu()">Academics</a>
+    <a href="#admissions" class="mobile-nav-link" onclick="toggleMobileMenu()">Admissions</a>
+    <a href="#gallery" class="mobile-nav-link" onclick="toggleMobileMenu()">Campus Life & Gallery</a>
+    <a href="#contact" class="mobile-nav-link" onclick="toggleMobileMenu()">Contact</a>
+    <button class="btn btn-accent mobile-nav-btn" onclick="toggleMobileMenu(); openAdmissionModal();">Apply Online</button>
+  </div>
+
+  <!-- --- HERO SECTION WITH MAIN CAROUSEL --- -->
+  <section class="hero" id="home">
+    <div class="hero-carousel">
+      <!-- Slide 1 (Main Entrance View) -->
+      <div class="carousel-slide active" style="background-image: url('images/WhatsApp Image 2026-07-10 at 7.27.32 PM.jpeg');"></div>
+      <!-- Slide 2 (Lush Lawns / Secondary View) -->
+      <div class="carousel-slide" style="background-image: url('images/WhatsApp Image 2026-07-13 at 10.37.15 PM (1).jpeg');"></div>
+      <!-- Slide 3 (Scenic Campus Landscape) -->
+      <div class="carousel-slide" style="background-image: url('images/WhatsApp Image 2026-07-13 at 10.37.14 PM (1).jpeg');"></div>
+    </div>
+    
+    <div class="container hero-content">
+      <div class="hero-text-wrapper reveal reveal-left active">
+        <span class="hero-subtitle">Under the Auspices of WAPDA</span>
+        <h1 class="hero-title">Shaping Leaders &amp; Inspiring Academic Brilliance</h1>
+        <p class="hero-description">Welcome to WAPDA Post Graduate College Tarbela Dam. We offer premium Board-affiliated Intermediate and University-affiliated Undergraduate programs in a secure, state-of-the-art, and serene environment.</p>
+        <div class="hero-btn-group">
+          <button class="btn btn-accent" onclick="openAdmissionModal()">Admissions Open 2026-27 <i class="fa-solid fa-arrow-right"></i></button>
+          <a href="#academics" class="btn btn-outline" style="color: white; border-color: white;">Explore Programs</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carousel Controls -->
+    <button class="carousel-btn carousel-btn-prev" id="carouselPrev"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="carousel-btn carousel-btn-next" id="carouselNext"><i class="fa-solid fa-chevron-right"></i></button>
+
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+      <span class="indicator active" data-slide="0"></span>
+      <span class="indicator" data-slide="1"></span>
+      <span class="indicator" data-slide="2"></span>
+    </div>
+  </section>
+
+  <!-- --- KEY METRICS / STATS OVERLAY --- -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-grid glass-card reveal reveal-up active">
+        <div class="stat-card">
+          <div class="stat-number">25<span>+</span></div>
+          <div class="stat-title">Years of Legacy</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">1,200<span>+</span></div>
+          <div class="stat-title">Active Students</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">35<span>+</span></div>
+          <div class="stat-title font-headings">M.Phil &amp; PhD Faculty</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">100<span>%</span></div>
+          <div class="stat-title">Secure &amp; Gated</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- PRINCIPAL'S WELCOME MESSAGE --- -->
+  <section class="principal-message-section section-padding" id="about">
+    <div class="container">
+      <div class="principal-container">
+        <!-- Photo card with overlap text -->
+        <div class="principal-image-card reveal reveal-left">
+          <img src="images/WhatsApp Image 2026-07-10 at 7.27.32 PM (1).jpeg" alt="Principal of WAPDA Post Graduate College Tarbela Dam">
+          <div class="principal-image-overlay">
+            <div class="principal-name">Prof. Muhammad Israeel</div>
+            <div class="principal-title">Principal &amp; Educationalist</div>
+          </div>
+        </div>
+        
+        <!-- Letter text -->
+        <div class="message-content reveal reveal-right">
+          <i class="fa-solid fa-quote-left message-quote-icon"></i>
+          <span class="section-badge">Welcome Address</span>
+          <h2 class="section-title" style="margin-bottom: 2rem;">Inspiring the Next Generation of Thinkers</h2>
+          <div class="message-text">
+            "Education is not merely the acquisition of knowledge, but the training of the mind to think, build character, and serve humanity."
+          </div>
+          <div class="message-body">
+            <p>On behalf of the faculty and administration, it is my absolute pleasure to welcome parents and prospective students to WAPDA Post Graduate College Tarbela Dam. Nestled in a scenic, peaceful and secure enclave, our college provides an exceptional ecosystem where academic rigor is paired with creative growth.</p>
+            <p>Backed by the resources of WAPDA, we maintain top-tier scientific laboratories, computing facilities, and recreational spaces. We aim to nurture young minds, helping them transition into responsible citizens, brilliant professionals, and ethical leaders who will drive our nation's progress.</p>
+          </div>
+          <div class="principal-signature">
+            <span class="signature-name">Prof. Muhammad Israeel</span>
+            <span class="signature-title">Principal, WAPDA Post Graduate College</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- WHY CHOOSE US GRID --- -->
+  <section class="why-us-section section-padding">
+    <div class="container">
+      <div class="section-header reveal reveal-up">
+        <span class="section-badge">Our Pillars</span>
+        <h2 class="section-title">Why Parents Trust WAPDA College</h2>
+        <p class="section-desc">We blend state-of-the-art facilities, qualified instruction, and values-based discipline to shape students for lifelong achievements.</p>
+      </div>
+      
+      <div class="why-us-grid">
+        <!-- 1. Gated & Secure -->
+        <div class="why-card reveal reveal-up delay-100">
+          <div class="why-icon-box">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h3 class="why-title">100% Gated Secure Campus</h3>
+          <p class="why-desc">Located in the secure WAPDA township at Tarbela Dam, offering a highly disciplined environment free from urban disruption.</p>
+        </div>
+        
+        <!-- 2. WAPDA Sponsorship -->
+        <div class="why-card reveal reveal-up delay-200">
+          <div class="why-icon-box">
+            <i class="fa-solid fa-building-columns"></i>
+          </div>
+          <h3 class="why-title">Backed by WAPDA</h3>
+          <p class="why-desc">Subsidized high-quality education backed by WAPDA's administration, ensuring top infrastructure, stable scheduling, and professional management.</p>
+        </div>
+        
+        <!-- 3. M.Phil & PhD Teachers -->
+        <div class="why-card reveal reveal-up delay-300">
+          <div class="why-icon-box">
+            <i class="fa-solid fa-users-gear"></i>
+          </div>
+          <h3 class="why-title">Distinguished M.Phil Faculty</h3>
+          <p class="why-desc">Our teachers are subject-matter experts, holding advanced academic degrees and dedicated to providing individual mentoring to students.</p>
+        </div>
+        
+        <!-- 4. Labs & IT -->
+        <div class="why-card reveal reveal-up delay-100">
+          <div class="why-icon-box">
+            <i class="fa-solid fa-flask"></i>
+          </div>
+          <h3 class="why-title">Advanced Lab Equipment</h3>
+          <p class="why-desc">Modern Physics, Chemistry, Biology, and computer laboratories designed to foster research and experimental learning.</p>
+        </div>
+        
+        <!-- 5. Holistic Sports -->
+        <div class="why-card reveal reveal-up delay-200">
+          <div class="why-icon-box">
+            <i class="fa-solid fa-trophy"></i>
+          </div>
+          <h3 class="why-title">Sports &amp; Co-Curriculars</h3>
+          <p class="why-desc">Vibrant sports complexes, debate clubs, science exhibitions, and annual events to ensure well-rounded student development.</p>
+        </div>
+        
+        <!-- 6. Board Results -->
+        <div class="why-card reveal reveal-up delay-300">
+          <div class="why-icon-box">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <h3 class="why-title">Top Board Affiliations</h3>
+          <p class="why-desc">Affiliated with BISE Abbottabad and Hazara University, consistently achieving excellent pass rates and board positions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- ACADEMIC PROGRAMS SECTIONS WITH TABS --- -->
+  <section class="academics-section section-padding" id="academics">
+    <div class="container">
+      <div class="section-header reveal reveal-up">
+        <span class="section-badge">Academic Offerings</span>
+        <h2 class="section-title">Explore Our Programs</h2>
+        <p class="section-desc">Select an academic level below to inspect curricula, duration, board affiliations, and pathways.</p>
+      </div>
+
+      <!-- Tab Buttons -->
+      <div class="tabs-nav-container reveal reveal-up">
+        <div class="tabs-nav">
+          <button class="tab-btn active" onclick="switchTab('intermediate')">Intermediate (HSSC)</button>
+          <button class="tab-btn" onclick="switchTab('undergraduate')">Undergraduate (BS / ADP)</button>
+        </div>
+      </div>
+
+      <!-- Tab 1: Intermediate -->
+      <div id="intermediate" class="tab-content active">
+        <div class="programs-grid">
+          <!-- Card 1: F.Sc Pre-Med -->
+          <div class="program-card reveal reveal-up delay-100">
+            <div class="program-img-box">
+              <span class="program-badge">Pre-Medical</span>
+              <img src="images/WhatsApp Image 2026-07-13 at 10.37.14 PM.jpeg" alt="F.Sc Pre-Medical">
+            </div>
+            <div class="program-info">
+              <div>
+                <h3 class="program-title">F.Sc Pre-Medical</h3>
+                <p class="program-desc">Focuses on biological sciences, medical theory, and advanced chemical processes.</p>
+              </div>
+              <div>
+                <div class="program-details">
+                  <div class="program-detail-item"><span>Duration:</span> <span>2 Years</span></div>
+                  <div class="program-detail-item"><span>Affiliation:</span> <span>BISE Abbottabad</span></div>
+                  <div class="program-detail-item"><span>Eligibility:</span> <span>Matric Science</span></div>
+                </div>
+                <button class="btn btn-primary btn-card" onclick="openAdmissionModal()">Apply Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: F.Sc Pre-Eng -->
+          <div class="program-card reveal reveal-up delay-200">
+            <div class="program-img-box">
+              <span class="program-badge">Pre-Engineering</span>
+              <img src="images/WhatsApp Image 2026-07-10 at 7.27.32 PM.jpeg" alt="F.Sc Pre-Engineering">
+            </div>
+            <div class="program-info">
+              <div>
+                <h3 class="program-title">F.Sc Pre-Engineering</h3>
+                <p class="program-desc">Focuses on mathematics, mechanics, physics, and foundations of engineering.</p>
+              </div>
+              <div>
+                <div class="program-details">
+                  <div class="program-detail-item"><span>Duration:</span> <span>2 Years</span></div>
+                  <div class="program-detail-item"><span>Affiliation:</span> <span>BISE Abbottabad</span></div>
+                  <div class="program-detail-item"><span>Eligibility:</span> <span>Matric Science</span></div>
+                </div>
+                <button class="btn btn-primary btn-card" onclick="openAdmissionModal()">Apply Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: ICS Computer Science -->
+          <div class="program-card reveal reveal-up delay-300">
+            <div class="program-img-box">
+              <span class="program-badge">Computer Science</span>
+              <img src="images/WhatsApp Image 2026-07-13 at 10.37.15 PM.jpeg" alt="ICS Computer Studies">
+            </div>
+            <div class="program-info">
+              <div>
+                <h3 class="program-title">ICS (Computer Studies)</h3>
+                <p class="program-desc">Combines computing theories, math, programming concepts, and practical logic.</p>
+              </div>
+              <div>
+                <div class="program-details">
+                  <div class="program-detail-item"><span>Duration:</span> <span>2 Years</span></div>
+                  <div class="program-detail-item"><span>Affiliation:</span> <span>BISE Abbottabad</span></div>
+                  <div class="program-detail-item"><span>Eligibility:</span> <span>Matric Science / Arts</span></div>
+                </div>
+                <button class="btn btn-primary btn-card" onclick="openAdmissionModal()">Apply Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: I.Com Commerce -->
+          <div class="program-card reveal reveal-up delay-400">
+            <div class="program-img-box">
+              <span class="program-badge">Commerce</span>
+              <img src="images/WhatsApp Image 2026-07-13 at 10.37.14 PM (1).jpeg" alt="I.Com Commerce">
+            </div>
+            <div class="program-info">
+              <div>
+                <h3 class="program-title">I.Com (Commerce)</h3>
+                <p class="program-desc">Building strong business foundations in accountancy, economics, and business math.</p>
+              </div>
+              <div>
+                <div class="program-details">
+                  <div class="program-detail-item"><span>Duration:</span> <span>2 Years</span></div>
+                  <div class="program-detail-item"><span>Affiliation:</span> <span>BISE Abbottabad</span></div>
+                  <div class="program-detail-item"><span>Eligibility:</span> <span>Matriculate</span></div>
+                </div>
+                <button class="btn btn-primary btn-card" onclick="openAdmissionModal()">Apply Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Undergraduate -->
+      <div id="undergraduate" class="tab-content">
+        <div class="programs-grid">
+          <!-- BS Computer Science -->
+          <div class="program-card">
+            <div class="program-img-box">
+              <span class="program-badge">BSCS</span>
+              <img src="images/WhatsApp Image 2026-07-13 at 10.37.15 PM.jpeg" alt="BS Computer Science">
+            </div>
+            <div class="program-info">
+              <div>
+                <h3 class="program-title">BS Computer Science</h3>
+                <p class="program-desc">Four-year degree focused on software engineering, web development, and algorithms.</p>
+              </div>
+              <div>
+                <div class="program-details">
+                  <div class="program-detail-item"><span>Duration:</span> <span>4 Years</span></div>
+                  <div class="program-detail-item"><span>Affiliation:</span> <span>Hazara University</span></div>
+                  <div class="program-detail-item"><span>Eligibility:</span> <span>F.Sc / ICS (50% min)</span></div>
+                </div>
+                <button class="btn btn-primary btn-card" onclick="openAdmissionModal()">Apply Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- BS Chemistry -->
+          <div class="program-card">
+            <div class="program-img-box">
+              <span class="program-badge">BS Chemistry</span>
+              <img src="images/WhatsApp Image 2026-07-13 at 10.37.14 PM.jpeg" alt="BS Chemistry">
+            </div>
+            <div class="program-info">
+              <div>
+                <h3 class="program-title">BS Chemistry</h3>
+                <p class="program-desc">Comprehensive study of chemical reactions, laboratory work, and organic synthesis.</p>
+              </div>
+              <div>
+                <div class="program-details">
+                  <div class="program-detail-item"><span>Duration:</span> <span>4 Years</span></div>
+                  <div class="program-detail-item"><span>Affiliation:</span> <span>Hazara University</span></div>
+                  <div class="program-detail-item"><span>Eligibility:</span> <span>F.Sc Pre-Med/Pre-Eng</span></div>
+                </div>
+                <button class="btn btn-primary btn-card" onclick="openAdmissionModal()">Apply Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- BS English -->
+          <div class="program-card">
+            <div class="program-img-box">
+              <span class="program-badge">BS English</span>
+              <img src="images/WhatsApp Image 2026-07-13 at 10.37.14 PM (1).jpeg" alt="BS English">
+            </div>
+            <div class="program-info">
+              <div>
+                <h3 class="program-title">BS English</h3>
+                <p class="program-desc">Studies of literature, critical text analysis, linguistics, and creative writing.</p>
+              </div>
+              <div>
+                <div class="program-details">
+                  <div class="program-detail-item"><span>Duration:</span> <span>4 Years</span></div>
+                  <div class="program-detail-item"><span>Affiliation:</span> <span>Hazara University</span></div>
+                  <div class="program-detail-item"><span>Eligibility:</span> <span>Intermediate (45% min)</span></div>
+                </div>
+                <button class="btn btn-primary btn-card" onclick="openAdmissionModal()">Apply Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Associate Degree ADP -->
+          <div class="program-card">
+            <div class="program-img-box">
+              <span class="program-badge">ADP</span>
+              <img src="images/WhatsApp Image 2026-07-10 at 7.27.32 PM.jpeg" alt="Associate Degree ADP">
+            </div>
+            <div class="program-info">
+              <div>
+                <h3 class="program-title">Associate Degrees (ADP)</h3>
+                <p class="program-desc">Two-year undergraduate skill-focused programs in Arts, Science, or Commerce.</p>
+              </div>
+              <div>
+                <div class="program-details">
+                  <div class="program-detail-item"><span>Duration:</span> <span>2 Years</span></div>
+                  <div class="program-detail-item"><span>Affiliation:</span> <span>Hazara University</span></div>
+                  <div class="program-detail-item"><span>Eligibility:</span> <span>F.Sc / ICS / I.Com</span></div>
+                </div>
+                <button class="btn btn-primary btn-card" onclick="openAdmissionModal()">Apply Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- ADMISSIONS PROCEDURE & FEES SECTION --- -->
+  <section class="admissions-section section-padding" id="admissions">
+    <div class="container">
+      <div class="admissions-grid">
+        <!-- Text details -->
+        <div class="admissions-content reveal reveal-left">
+          <span class="section-badge">How to Join</span>
+          <h2 class="section-title">Admissions Procedure</h2>
+          <p class="section-desc">We follow a transparent, merit-driven admission path to ensure that all eligible students get a fair opportunity to study.</p>
+          
+          <div class="steps-list">
+            <!-- Step 1 -->
+            <div class="step-item">
+              <div class="step-num">01</div>
+              <div>
+                <h4 class="step-text-title">Submit Application Form</h4>
+                <p class="step-text-desc">Click 'Apply Now' to fill out the online registration, select your desired course, and provide basic details.</p>
+              </div>
+            </div>
+            
+            <!-- Step 2 -->
+            <div class="step-item">
+              <div class="step-num">02</div>
+              <div>
+                <h4 class="step-text-title">Verification of Documents</h4>
+                <p class="step-text-desc">Bring copy of Matric/SSC certificates, B-Form or CNIC, passport-sized photographs, and character certificate to the college office.</p>
+              </div>
+            </div>
+            
+            <!-- Step 3 -->
+            <div class="step-item">
+              <div class="step-num">03</div>
+              <div>
+                <h4 class="step-text-title">Merit Display &amp; Interviews</h4>
+                <p class="step-text-desc">Selected applicants will be featured in the official merit list and will complete a brief interview session with our admission board.</p>
+              </div>
+            </div>
+          </div>
+          
+          <div>
+            <button class="btn btn-accent" onclick="openAdmissionModal()">Start Registration <i class="fa-solid fa-pen-to-square"></i></button>
+          </div>
+        </div>
+        
+        <!-- Fee structure card -->
+        <div class="fee-card reveal reveal-right">
+          <h3 class="fee-title">Estimated Semester Fee Structure</h3>
+          <table class="fee-table">
+            <thead>
+              <tr>
+                <th>Program</th>
+                <th>WAPDA Employees</th>
+                <th>Locals / Others</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>F.Sc Pre-Medical / Eng</td>
+                <td class="highlight">Rs. 8,500</td>
+                <td>Rs. 18,000</td>
+              </tr>
+              <tr>
+                <td>ICS / I.Com</td>
+                <td class="highlight">Rs. 9,000</td>
+                <td>Rs. 19,500</td>
+              </tr>
+              <tr>
+                <td>BS Computer Science</td>
+                <td class="highlight">Rs. 18,500</td>
+                <td>Rs. 35,000</td>
+              </tr>
+              <tr>
+                <td>BS Chemistry / English</td>
+                <td class="highlight">Rs. 15,000</td>
+                <td>Rs. 28,000</td>
+              </tr>
+              <tr>
+                <td>Associate Degrees (ADP)</td>
+                <td class="highlight">Rs. 12,000</td>
+                <td>Rs. 22,000</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="fee-notes">
+            <p><strong>Note:</strong> WAPDA employee children receive specialized fee benefits and priorities. Transport fees and lab security costs are billed separately.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- NOTICE BOARD & TESTIMONIALS --- -->
+  <section class="notice-testimonials-section section-padding">
+    <div class="container">
+      <div class="notices-testimonials-grid">
+        
+        <!-- Notice Board (Left) -->
+        <div class="notice-board-card reveal reveal-left">
+          <div class="notice-board-header">
+            <h3 class="notice-board-title"><i class="fa-solid fa-circle-exclamation"></i> News &amp; Notices</h3>
+            <span class="notice-board-link">Latest Updates</span>
+          </div>
+          
+          <div class="notice-list">
+            <!-- Notice 1 -->
+            <div class="notice-item">
+              <div class="notice-date">
+                <span class="notice-day">14</span>
+                <span class="notice-month">Jul</span>
+              </div>
+              <div class="notice-info-content">
+                <span class="notice-tag admission">Admission</span>
+                <a href="#admissions" class="notice-text">Admission portal goes live for 2026-27 Intermediate sessions.</a>
+              </div>
+            </div>
+            
+            <!-- Notice 2 -->
+            <div class="notice-item">
+              <div class="notice-date">
+                <span class="notice-day">08</span>
+                <span class="notice-month">Jul</span>
+              </div>
+              <div class="notice-info-content">
+                <span class="notice-tag academic">Academic</span>
+                <a href="#academics" class="notice-text">BISE Abbottabad Intermediate annual exam position-holders ceremony announced.</a>
+              </div>
+            </div>
+            
+            <!-- Notice 3 -->
+            <div class="notice-item">
+              <div class="notice-date">
+                <span class="notice-day">30</span>
+                <span class="notice-month">Jun</span>
+              </div>
+              <div class="notice-info-content">
+                <span class="notice-tag event">Event</span>
+                <a href="#gallery" class="notice-text">Annual Inter-College Sports &amp; Athletics Championships schedule finalized.</a>
+              </div>
+            </div>
+            
+            <!-- Notice 4 -->
+            <div class="notice-item">
+              <div class="notice-date">
+                <span class="notice-day">15</span>
+                <span class="notice-month">Jun</span>
+              </div>
+              <div class="notice-info-content">
+                <span class="notice-tag academic">Academic</span>
+                <a href="#academics" class="notice-text">Summer break schedule released for BS and ADP classes. Classes resume on August 10.</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonials (Right) -->
+        <div class="testimonials-wrapper reveal reveal-right">
+          <div class="testimonial-card">
+            <i class="fa-solid fa-quote-left testimonial-quote-icon"></i>
+            
+            <div class="testimonial-slider" id="testimonialSlider">
+              <!-- Slide 1 -->
+              <div class="testimonial-slide active">
+                <p class="testimonial-text">"As a WAPDA employee, I wanted a secure and disciplined college for my son. WAPDA Post Graduate College Tarbela Dam exceeded my expectations. The M.Phil teachers are excellent, and my son got high marks in his F.Sc Board exams."</p>
+                <div class="testimonial-author">
+                  <img src="images/WhatsApp Image 2026-07-10 at 7.27.32 PM (2).jpeg" alt="Parent Avatar" class="testimonial-avatar">
+                  <div class="author-info">
+                    <span class="author-name">Engr. Kamran Shahzad</span>
+                    <span class="author-role">Parent (WAPDA Senior Engineer)</span>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Slide 2 -->
+              <div class="testimonial-slide">
+                <p class="testimonial-text">"The college provided me with the ideal study environment. The computer laboratories are equipped with fast internet, and the classrooms are peaceful. Thanks to the support here, I secured admission in a top engineering university."</p>
+                <div class="testimonial-author">
+                  <img src="images/WhatsApp Image 2026-07-10 at 7.27.32 PM (1).jpeg" alt="Student Avatar" class="testimonial-avatar">
+                  <div class="author-info">
+                    <span class="author-name">Zubair Khan</span>
+                    <span class="author-role">Alumni (Batch of 2024)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="testimonial-controls">
+              <button class="testimonial-btn" id="testimonialPrev"><i class="fa-solid fa-chevron-left"></i></button>
+              <button class="testimonial-btn" id="testimonialNext"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- --- FILTERABLE CAMPUS LIFE GALLERY --- -->
+  <section class="gallery-section section-padding" id="gallery">
+    <div class="container">
+      <div class="section-header reveal reveal-up">
+        <span class="section-badge">Gallery View</span>
+        <h2 class="section-title">Inside Our Campus</h2>
+        <p class="section-desc">Filter through pictures of our scenic grounds, study classrooms, science laboratories, and facilities.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="gallery-filters reveal reveal-up">
+        <button class="filter-btn active" data-filter="all">All Photos</button>
+        <button class="filter-btn" data-filter="campus">Campus Grounds</button>
+        <button class="filter-btn" data-filter="infrastructure">Infrastructure</button>
+        <button class="filter-btn" data-filter="activities">Activities</button>
+      </div>
+
+      <!-- Image Grid -->
+      <div class="gallery-grid reveal reveal-up">
+        <!-- Item 1 -->
+        <div class="gallery-item" data-category="campus" data-index="0">
+          <img src="images/WhatsApp Image 2026-07-10 at 7.27.32 PM.jpeg" alt="College Front Facade">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus gallery-overlay-icon"></i>
+            <span class="gallery-item-title">Main Campus Front</span>
+            <span class="gallery-item-category">Campus Grounds</span>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="gallery-item" data-category="infrastructure" data-index="1">
+          <img src="images/WhatsApp Image 2026-07-13 at 10.37.14 PM.jpeg" alt="Academic Block Entrance">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus gallery-overlay-icon"></i>
+            <span class="gallery-item-title">Academic Building</span>
+            <span class="gallery-item-category">Infrastructure</span>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="gallery-item" data-category="campus" data-index="2">
+          <img src="images/WhatsApp Image 2026-07-13 at 10.37.14 PM (1).jpeg" alt="Scenic Lawns & Mountain View">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus gallery-overlay-icon"></i>
+            <span class="gallery-item-title">Scenic Hillside View</span>
+            <span class="gallery-item-category">Campus Grounds</span>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="gallery-item" data-category="infrastructure" data-index="3">
+          <img src="images/WhatsApp Image 2026-07-13 at 10.37.15 PM.jpeg" alt="College Clock Tower View">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus gallery-overlay-icon"></i>
+            <span class="gallery-item-title">College Clock Tower</span>
+            <span class="gallery-item-category">Infrastructure</span>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="gallery-item" data-category="activities" data-index="4">
+          <img src="images/WhatsApp Image 2026-07-13 at 10.37.15 PM (1).jpeg" alt="Lush Green Lawns during Assembly">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus gallery-overlay-icon"></i>
+            <span class="gallery-item-title">Assembly Lawns</span>
+            <span class="gallery-item-category">Activities</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- LIGHTBOX POPUP --- -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <span class="lightbox-close" id="lightboxClose">&times;</span>
+      <img src="" alt="" class="lightbox-img" id="lightboxImg">
+      <div class="lightbox-caption" id="lightboxCaption">Caption Text</div>
+      <button class="lightbox-btn lightbox-btn-prev" id="lightboxPrev"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="lightbox-btn lightbox-btn-next" id="lightboxNext"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </div>
+
+  <!-- --- CONTACT & INQUIRY SECTION --- -->
+  <section class="contact-section section-padding" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <!-- Info column + Map -->
+        <div class="contact-info-panel reveal reveal-left">
+          <span class="section-badge">Get In Touch</span>
+          <h2 class="section-title">Contact Information</h2>
+          <p class="section-desc">Have questions about admissions, fees, or administrative procedures? Contact our office directly.</p>
+          
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="fa-solid fa-location-arrow"></i></div>
+            <div class="contact-info-text-group">
+              <span class="contact-info-label">Address</span>
+              <span class="contact-info-val">WAPDA Post Graduate College Tarbela Dam, Sector-4, Swabi / Haripur Border, Khyber Pakhtunkhwa, Pakistan.</span>
+            </div>
+          </div>
+          
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="fa-solid fa-phone-volume"></i></div>
+            <div class="contact-info-text-group">
+              <span class="contact-info-label">Phone Numbers</span>
+              <span class="contact-info-val">+92 (938) 281190 / +92 (938) 281193</span>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+            <div class="contact-info-text-group">
+              <span class="contact-info-label">Emails</span>
+              <span class="contact-info-val">admissions@wpgctarbela.edu.pk<br>info@wpgctarbela.edu.pk</span>
+            </div>
+          </div>
+
+          <!-- Embed Google Map Centered at Swabi Tarbela dam region -->
+          <div class="map-wrapper">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13175.767576550742!2d72.70560867822998!3d34.12224792683935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38df21b14a2bf17d%3A0xe54d3e8e2fa53ef8!2sTarbela%20Dam%2C%20Haripur%2C%20Khyber%20Pakhtunkhwa%2C%20Pakistan!5e0!3m2!1sen!2s!4v1689250000000!5m2!1sen!2s" 
+              class="map-frame" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Quick Inquiry Form -->
+        <div class="inquiry-form-card reveal reveal-right">
+          <h3 class="inquiry-form-title">Send a Quick Inquiry</h3>
+          <p class="inquiry-form-subtitle">For queries regarding hostels, transports, or fees, submit the form below. Our response team will email you within 24 hours.</p>
+          
+          <form id="inquiryForm" onsubmit="handleInquirySubmit(event)">
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="iqName" class="form-label">Full Name</label>
+                <input type="text" id="iqName" class="form-control" placeholder="e.g. Aslam Khan" required>
+              </div>
+              <div class="form-group">
+                <label for="iqEmail" class="form-label">Email Address</label>
+                <input type="email" id="iqEmail" class="form-control" placeholder="e.g. aslam@gmail.com" required>
+              </div>
+            </div>
+            
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="iqPhone" class="form-label">Contact Number</label>
+                <input type="tel" id="iqPhone" class="form-control" placeholder="e.g. 0300-1234567" required>
+              </div>
+              <div class="form-group">
+                <label for="iqSubject" class="form-label">Subject</label>
+                <select id="iqSubject" class="form-control" required>
+                  <option value="" disabled selected>Select subject</option>
+                  <option value="Admission Criteria">Admission Criteria</option>
+                  <option value="Fee & Concessions">Fee &amp; Concessions</option>
+                  <option value="Hostel Accommodation">Hostel Accommodation</option>
+                  <option value="Other Query">Other Query</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="iqMessage" class="form-label">Message Details</label>
+              <textarea id="iqMessage" class="form-control" placeholder="Write your question here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-btn">Submit Inquiry <i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- --- MULTI-STEP REGISTRATION MODAL --- -->
+  <div class="modal" id="admissionModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title">Online Admission Portal</h3>
+        <span class="modal-close" onclick="closeAdmissionModal()">&times;</span>
+      </div>
+      <div class="modal-body">
+        
+        <!-- Step Indicators -->
+        <div class="modal-steps">
+          <div class="modal-step active" id="mStep1">
+            <span class="modal-step-dot">1</span>
+            <span class="modal-step-label">Personal</span>
+          </div>
+          <div class="modal-step" id="mStep2">
+            <span class="modal-step-dot">2</span>
+            <span class="modal-step-label">Academic</span>
+          </div>
+          <div class="modal-step" id="mStep3">
+            <span class="modal-step-dot">3</span>
+            <span class="modal-step-label">Program</span>
+          </div>
+        </div>
+
+        <form id="admissionForm" onsubmit="handleAdmissionSubmit(event)">
+          <!-- STEP 1: Personal Info -->
+          <div class="form-step-section active" id="secStep1">
+            <h4 class="form-step-section-title">Personal Details</h4>
+            
+            <div class="form-group">
+              <label for="stdName" class="form-label">Student Full Name</label>
+              <input type="text" id="stdName" class="form-control" placeholder="Enter student's full name" required>
+            </div>
+
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="stdFatherName" class="form-label">Father's Name</label>
+                <input type="text" id="stdFatherName" class="form-control" placeholder="Father's name" required>
+              </div>
+              <div class="form-group">
+                <label for="stdFatherCNIC" class="form-label">Father's CNIC</label>
+                <input type="text" id="stdFatherCNIC" class="form-control" placeholder="e.g. 37405-1234567-9" required>
+              </div>
+            </div>
+
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="stdPhone" class="form-label">Contact Mobile No</label>
+                <input type="tel" id="stdPhone" class="form-control" placeholder="e.g. 0333-1234567" required>
+              </div>
+              <div class="form-group">
+                <label for="stdCategory" class="form-label">Quota / Category</label>
+                <select id="stdCategory" class="form-control" required>
+                  <option value="" disabled selected>Select status</option>
+                  <option value="WAPDA Employee Children">WAPDA Employee Child</option>
+                  <option value="Non-WAPDA / Local">Local / Non-WAPDA</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 2: Academic Info -->
+          <div class="form-step-section" id="secStep2">
+            <h4 class="form-step-section-title">Previous Academic Records</h4>
+
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="stdPrevDegree" class="form-label">Last Degree Completed</label>
+                <select id="stdPrevDegree" class="form-control" required>
+                  <option value="" disabled selected>Select level</option>
+                  <option value="Matric Science">Matric (Science)</option>
+                  <option value="Matric Arts">Matric (Arts)</option>
+                  <option value="Intermediate Pre-Med">F.Sc (Pre-Medical)</option>
+                  <option value="Intermediate Pre-Eng">F.Sc (Pre-Engineering)</option>
+                  <option value="Intermediate ICS">ICS (Computer Studies)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="stdBoard" class="form-label">Examining Board/University</label>
+                <input type="text" id="stdBoard" class="form-control" placeholder="e.g. BISE Abbottabad" required>
+              </div>
+            </div>
+
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="stdObtainedMarks" class="form-label">Obtained Marks</label>
+                <input type="number" id="stdObtainedMarks" class="form-control" placeholder="Obtained score" min="0" required>
+              </div>
+              <div class="form-group">
+                <label for="stdTotalMarks" class="form-label">Total Marks</label>
+                <input type="number" id="stdTotalMarks" class="form-control" placeholder="Total score (e.g. 1100)" min="0" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="stdInstitute" class="form-label">Previous Institution Name</label>
+              <input type="text" id="stdInstitute" class="form-control" placeholder="Enter last school/college name" required>
+            </div>
+          </div>
+
+          <!-- STEP 3: Program Selection -->
+          <div class="form-step-section" id="secStep3">
+            <h4 class="form-step-section-title">Desired Admission Details</h4>
+
+            <div class="form-group">
+              <label for="stdApplyProgram" class="form-label">Select Program for Admission</label>
+              <select id="stdApplyProgram" class="form-control" required>
+                <option value="" disabled selected>Select desired program</option>
+                <optgroup label="Intermediate level (HSSC)">
+                  <option value="F.Sc Pre-Medical">F.Sc (Pre-Medical)</option>
+                  <option value="F.Sc Pre-Engineering">F.Sc (Pre-Engineering)</option>
+                  <option value="ICS Computer studies">ICS (Computer Science)</option>
+                  <option value="I.Com Commerce">I.Com (Commerce)</option>
+                </optgroup>
+                <optgroup label="Bachelor level (Undergraduate)">
+                  <option value="BS Computer Science">BS Computer Science</option>
+                  <option value="BS Chemistry">BS Chemistry</option>
+                  <option value="BS English">BS English</option>
+                  <option value="Associate Degree Program">Associate Degree (ADP)</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="stdHostel" class="form-label">Do you require Hostel Accomodation?</label>
+              <select id="stdHostel" class="form-control" required>
+                <option value="No" selected>No, I am a day scholar</option>
+                <option value="Yes">Yes, require hostel room</option>
+              </select>
+            </div>
+
+            <div class="form-group" style="margin-top: 1.5rem;">
+              <label class="form-label" style="display: flex; align-items: flex-start; gap: 0.5rem; text-transform: none; font-weight: 500;">
+                <input type="checkbox" id="stdAgree" style="margin-top: 0.25rem;" required>
+                <span>I hereby declare that all provided records are true, and I agree to abide by the rules and regulations of WAPDA Post Graduate College.</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Footer Buttons navigation -->
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline" id="btnModalBack" style="display: none;" onclick="navigateStep(-1)">Back</button>
+            <button type="button" class="btn btn-primary" id="btnModalNext" onclick="navigateStep(1)">Next Step <i class="fa-solid fa-arrow-right"></i></button>
+            <button type="submit" class="btn btn-accent" id="btnModalSubmit" style="display: none;">Submit Application <i class="fa-solid fa-circle-check"></i></button>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- --- TOAST SUCCESS NOTIFICATION --- -->
+  <div class="toast" id="toast">
+    <i class="fa-solid fa-circle-check"></i>
+    <div>
+      <h4 style="color: white; font-weight: 700; font-size: 0.95rem;">Submission Successful!</h4>
+      <p style="font-size: 0.8rem; opacity: 0.9;">Our admissions desk will contact you soon.</p>
+    </div>
+  </div>
+
+  <!-- --- FOOTER --- -->
+  <footer class="main-footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        
+        <!-- Info Column -->
+        <div class="footer-brand">
+          <div class="footer-logo-wrap">
+            <img src="images/logo1.jpeg" alt="College Crest" class="footer-logo">
+            <div>
+              <span class="footer-logo-title">WAPDA College</span>
+              <span class="footer-logo-subtitle">Tarbela Dam</span>
+            </div>
+          </div>
+          <p class="footer-desc">Under the auspices of WAPDA, delivering top-quality education, state-of-the-art laboratory training, and holistic student guidance since 1999.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Academic Links -->
+        <div>
+          <h4 class="footer-column-title">Programs</h4>
+          <ul class="footer-links">
+            <li><a href="#academics" class="footer-link" onclick="switchTab('intermediate')"><i class="fa-solid fa-chevron-right"></i> F.Sc Pre-Medical</a></li>
+            <li><a href="#academics" class="footer-link" onclick="switchTab('intermediate')"><i class="fa-solid fa-chevron-right"></i> F.Sc Pre-Engineering</a></li>
+            <li><a href="#academics" class="footer-link" onclick="switchTab('intermediate')"><i class="fa-solid fa-chevron-right"></i> ICS Computer Science</a></li>
+            <li><a href="#academics" class="footer-link" onclick="switchTab('undergraduate')"><i class="fa-solid fa-chevron-right"></i> BS Computer Science</a></li>
+            <li><a href="#academics" class="footer-link" onclick="switchTab('undergraduate')"><i class="fa-solid fa-chevron-right"></i> BS Chemistry / English</a></li>
+          </ul>
+        </div>
+
+        <!-- Campus Life Links -->
+        <div>
+          <h4 class="footer-column-title">Campus Life</h4>
+          <ul class="footer-links">
+            <li><a href="#gallery" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Science Laboratories</a></li>
+            <li><a href="#gallery" class="footer-link"><i class="fa-solid fa-chevron-right"></i> IT &amp; Tech Centers</a></li>
+            <li><a href="#gallery" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Central Library</a></li>
+            <li><a href="#gallery" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Sports Grounds</a></li>
+            <li><a href="#about" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Faculty &amp; Staff</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact details -->
+        <div>
+          <h4 class="footer-column-title">Address &amp; Support</h4>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-map-location-dot"></i>
+              <span>Sector-4, WAPDA Township, Tarbela Dam, Khyber Pakhtunkhwa, Pakistan.</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-square-phone"></i>
+              <span>+92 (938) 281190<br>+92 (938) 281193</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-square-envelope"></i>
+              <span>admissions@wpgctarbela.edu.pk</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Copyright bar -->
+    <div class="footer-bottom">
+      <div class="container">
+        <span>&copy; 2026 WAPDA Post Graduate College Tarbela Dam. All rights reserved.</span>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">WAPDA Portal</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- --- JAVASCRIPT ANIMATIONS AND LOGIC --- -->
+  <script src="animations.js"></script>
+</body>
+</html>
